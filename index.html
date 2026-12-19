@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashomeri | Office Supplies and Stationery &amp; B2B Procurement</title>
+<meta name="description" content="Ashomeri: office supplies and stationery.
+  Tap a tool in the pen holder, browse products, add them
+  to your cart, check out or request a bulk quote.">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ashomeridesign.css">
+</head>
+<body>
+
+<!-- ===== MAIN SCENE ===== -->
+<main id="stage">
+
+  <!-- window: sky, clouds, trees, fireflies, curtains -->
+  <div class="window" aria-hidden="true">
+    <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+    <div class="hill"></div>
+    <!-- trees, bushes and grass tufts: sized from the window so they sit naturally on the grass on every screen -->
+    <svg width="0" height="0" focusable="false"><defs>
+      <symbol id="s-round" viewBox="0 0 100 140"><path d="M44 140 46 84H54L56 140Z" fill="#a07f5e"/><path d="M50 108 33 90M50 98 66 82" stroke="#a07f5e" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="44" r="32" fill="#6f9e69"/><circle cx="27" cy="68" r="25" fill="#7aa873"/><circle cx="73" cy="68" r="25" fill="#7aa873"/><circle cx="50" cy="72" r="26" fill="#74a36e"/><circle cx="42" cy="34" r="14" fill="#8db57e" opacity=".8"/><circle cx="68" cy="60" r="9" fill="#8db57e" opacity=".7"/></symbol>
+      <symbol id="s-pine" viewBox="0 0 100 140"><rect x="44" y="118" width="12" height="22" fill="#a07f5e"/><path d="M50 56 92 126H8Z" fill="#558a68"/><path d="M50 26 80 86H20Z" fill="#5f9570"/><path d="M50 2 72 46H28Z" fill="#6aa076"/><path d="M50 2 60 22H40Z" fill="#82b58b" opacity=".6"/></symbol>
+      <symbol id="s-bush" viewBox="0 0 100 50"><path d="M2 50C0 34 12 26 26 28C30 12 50 6 62 16C78 8 96 22 94 40C98 44 98 48 98 50Z" fill="#6f9e69"/><circle cx="34" cy="30" r="14" fill="#7dac74"/><circle cx="62" cy="28" r="16" fill="#7dac74"/><circle cx="48" cy="36" r="12" fill="#86b47d"/><circle cx="24" cy="38" r="2.2" fill="#f7c3d3"/><circle cx="58" cy="22" r="2.2" fill="#ffe3b8"/><circle cx="72" cy="36" r="2.2" fill="#f7c3d3"/><circle cx="40" cy="44" r="2" fill="#fff"/></symbol>
+      <symbol id="s-tuft" viewBox="0 0 40 20"><path d="M2 20 5 6 9 20ZM11 20 16 2 21 20ZM23 20 29 7 33 20Z" fill="#5f9570"/></symbol>
+    </defs></svg>
+    <div class="scenery">
+      <svg class="tree t2" viewBox="0 0 100 140"><use href="#s-pine"/></svg>
+      <svg class="tree t3" viewBox="0 0 100 140"><use href="#s-round"/></svg>
+      <svg class="tree t1" viewBox="0 0 100 140"><use href="#s-round"/></svg>
+      <svg class="tree t4" viewBox="0 0 100 140"><use href="#s-pine"/></svg>
+      <svg class="bush b1" viewBox="0 0 100 50"><use href="#s-bush"/></svg>
+      <svg class="bush b2" viewBox="0 0 100 50"><use href="#s-bush"/></svg>
+      <svg class="bush b3" viewBox="0 0 100 50"><use href="#s-bush"/></svg>
+      <svg class="bush b4" viewBox="0 0 100 50"><use href="#s-bush"/></svg>
+      <svg class="tuft f1" viewBox="0 0 40 20"><use href="#s-tuft"/></svg>
+      <svg class="tuft f2" viewBox="0 0 40 20"><use href="#s-tuft"/></svg>
+    </div>
+    <div id="flies"></div><div class="rail"></div>
+    <div class="curtain left"></div><div class="curtain right"></div>
+  </div>
+
+  <!-- table with books, a lamp you can tap to switch on/off, and a little pixel cat -->
+  <div class="table">
+    <div class="books" aria-hidden="true"></div>
+    <button type="button" class="lampbtn" id="lampBtn" aria-label="Table lamp" aria-pressed="true" title="Tap to turn the lamp off or on"><span class="lamp"></span></button>
+    <div class="pcat rest" id="cat" aria-hidden="true">
+      <svg viewBox="0 0 17 11" shape-rendering="crispEdges">
+        <g class="tailA" fill="#5b4a66"><rect x="1" y="1" width="1" height="4"/><rect x="2" y="4" width="1" height="1"/></g>
+        <g class="tailB" fill="#5b4a66"><rect x="0" y="1" width="2" height="1"/><rect x="1" y="2" width="1" height="3"/><rect x="2" y="4" width="1" height="1"/></g>
+        <g class="legA"><rect x="3" y="9" width="2" height="2" fill="#5b4a66"/><rect x="8" y="9" width="2" height="2" fill="#5b4a66"/><rect x="3" y="10" width="2" height="1" fill="#fff4e4"/><rect x="8" y="10" width="2" height="1" fill="#fff4e4"/></g>
+        <g class="legB"><rect x="5" y="9" width="2" height="2" fill="#5b4a66"/><rect x="10" y="9" width="2" height="2" fill="#5b4a66"/><rect x="5" y="10" width="2" height="1" fill="#fff4e4"/><rect x="10" y="10" width="2" height="1" fill="#fff4e4"/></g>
+        <rect x="3" y="4" width="9" height="5" fill="#5b4a66"/>
+        <rect x="5" y="4" width="1" height="2" fill="#46385a"/><rect x="8" y="4" width="1" height="2" fill="#46385a"/>
+        <rect x="4" y="8" width="6" height="1" fill="#fff4e4"/><rect x="11" y="7" width="1" height="2" fill="#fff4e4"/>
+        <rect x="11" y="2" width="6" height="5" fill="#5b4a66"/>
+        <path fill="#5b4a66" d="M11 0h1v2h-1zM12 1h1v1h-1zM16 0h1v2h-1zM15 1h1v1h-1z"/>
+        <rect x="12" y="4" width="4" height="3" fill="#fff4e4"/>
+        <rect x="13" y="4" width="2" height="1" fill="#f08fae"/>
+        <rect class="ceye" x="12" y="3" width="1" height="1" fill="#ffe66d"/><rect class="ceye" x="15" y="3" width="1" height="1" fill="#ffe66d"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- header: logo, store name, account, cart, quote, categories -->
+  <header>
+    <div class="brand">
+      <!-- YOUR LOGO: save your image as images/logo.png (or change the file name below). It is cropped into a circle. -->
+      <span class="logo"><img src="images/logo.png" alt="Ashomeri logo" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
+      <b>Ashomeri</b>
+    </div>
+
+    <button id="accountBtn" class="px hbtn" aria-label="Account">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      <span id="accountLabel">Account</span>
+    </button>
+
+    <button id="cartBtn" class="px hbtn" aria-label="Cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2l2-8H6.2"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg>
+      <span>Cart</span>
+      <span id="cartCount" class="count" hidden>0</span>
+    </button>
+
+    <button id="quote" class="px hbtn" aria-label="Bulk quote">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>
+      <span>Quote</span>
+    </button>
+
+    <nav aria-label="Categories"></nav>
+  </header>
+
+  <!-- title and pen holder (filled by ashomerijave.js) -->
+  <div class="title"><h1></h1><p></p></div>
+  <div id="holder"></div>
+
+  <!-- bottom buttons: previous / next slide to another category -->
+  <button class="low px icon" id="prev" aria-label="Previous category"><i></i></button>
+  <button class="low px" id="shop">Shop now</button>
+  <button class="low px icon" id="next" aria-label="Next category"><i></i></button>
+</main>
+
+<!-- ===== PULL-UP SHOP PANEL ===== -->
+<section id="sheet" aria-label="Products"><div id="panel"></div></section>
+
+<!-- ===== DRAWER: cart, checkout, account, orders, admin, quote ===== -->
+<aside aria-label="Cart, checkout and account">
+  <button class="pill" id="close">Close</button>
+  <div id="body"></div>
+</aside>
+
+<!-- small message that pops up at the bottom -->
+<div id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="position:fixed;inset:40% 10% auto;text-align:center">Please turn on JavaScript to use the Ashomeri store.</p></noscript>
+
+<script src="ashomerijava.js"></script>
+</body>
+</html>
